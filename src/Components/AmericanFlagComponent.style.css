@@ -1,0 +1,11 @@
+.flag-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+  }
+  
+  canvas {
+    border: 1px solid black;
+  }
+  

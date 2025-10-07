@@ -1,0 +1,18 @@
+.clock {
+    font-size: 48px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  
+  .clock .hours, .clock .minutes {
+    color: black; /* You can set this to any color you like */
+  }
+  
+  .clock .seconds {
+    color: red; /* This will make the seconds part red */
+  }
+    
+  
